@@ -15,7 +15,7 @@ export async function searchChunks(query: string, limit = 5): Promise<ChunkResul
 
   const { data, error } = await supabase.rpc('match_document_chunks', {
     query_embedding: embedding,
-    match_threshold: 0.3,
+    match_threshold: 0.25,
     match_count: limit,
   })
 

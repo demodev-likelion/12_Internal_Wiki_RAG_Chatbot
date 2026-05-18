@@ -33,7 +33,7 @@ export async function POST(request: Request) {
     return new Response('질문을 입력해주세요.', { status: 400 })
   }
 
-  const chunks = await searchChunks(question, 5)
+  const chunks = await searchChunks(question, 10)
 
   const encoder = new TextEncoder()
 
